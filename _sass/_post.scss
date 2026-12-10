@@ -373,14 +373,15 @@ html[data-theme="dark"] .blog-index {
     figure.chart {
       margin: 1.75rem 0 2rem;
 
-      // Chart fills the column, capped on phones
+      // Chart sits centered with room around it, capped on phones
       img {
         display: block;
-        width: 100%;
+        width: 86%;
         height: auto;
         margin: 0 auto;
 
         @media (max-width: 767px) {
+          width: 100%;
           max-width: 30rem;
         }
       }
@@ -391,6 +392,13 @@ html[data-theme="dark"] .blog-index {
         font-style: italic;
         line-height: 1.5;
         color: var(--post-muted);
+        width: 86%;
+        margin-left: auto;
+        margin-right: auto;
+
+        @media (max-width: 767px) {
+          width: 100%;
+        }
       }
     }
 
