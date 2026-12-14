@@ -23,6 +23,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/tutorials/";
           },
+        },{id: "nav-blog",
+          title: "Blog",
+          description: "News from the ACT ecosystem.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
         },{id: "nav-publications",
           title: "Publications",
           description: "Publications in reverse chronological order.",

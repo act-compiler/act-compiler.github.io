@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 392" width="720" height="392" role="img" aria-labelledby="title">
+  <title id="title">Decode tok/s of six small models on one Trainium2 chip, by tool</title>
+  <style>
+    @font-face { font-family: RobotoSVG; font-weight: 400; src: url(data:font/woff;base64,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) format('woff'); }
+    @font-face { font-family: RobotoSVG; font-weight: 700; src: url(data:font/woff;base64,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) format('woff'); }
+    text { font-family: RobotoSVG, "Helvetica Neue", Helvetica, Arial, sans-serif; dominant-baseline: central; }
+    .title { font-size: 14px; font-weight: 700; fill: #1c1c1d; }
+    .key { font-size: 13px; fill: #1c1c1d; }
+    .cluster { font-size: 12px; fill: #6b6b6b; text-anchor: middle; }
+    .value { font-size: 13px; font-weight: 700; fill: #b509ac; text-anchor: middle; }
+    text.grid { font-size: 11px; fill: #6b6b6b; text-anchor: end; }
+    path.grid { fill: none; stroke: #ececec; stroke-width: 1; }
+    .axis { fill: none; stroke: #cfcfcf; stroke-width: 1; }
+    .x { fill: none; stroke: #8a8a8a; stroke-width: 1.5; stroke-linecap: round; }
+  </style>
+  <rect x="0" y="4.8" width="10.4" height="10.4" rx="2" fill="#cfcfcf"/>
+  <text class="key" x="15.6" y="10">neuronx-cc</text>
+  <rect x="98" y="4.8" width="10.4" height="10.4" rx="2" fill="#ababab"/>
+  <text class="key" x="113.6" y="10">TorchNeuron</text>
+  <rect x="204" y="4.8" width="10.4" height="10.4" rx="2" fill="#878787"/>
+  <text class="key" x="219.6" y="10">NxDI</text>
+  <rect x="266" y="4.8" width="10.4" height="10.4" rx="2" fill="#5c5c5c"/>
+  <text class="key" x="281.6" y="10">vLLM Neuron</text>
+  <rect x="374" y="4.8" width="10.4" height="10.4" rx="2" fill="#b509ac"/>
+  <text class="key" x="389.6" y="10">ACT-Trn2</text>
+  <path class="x" d="M 467.3 6.1 L 475.1 13.9 M 467.3 13.9 L 475.1 6.1"/>
+  <text class="key" x="481.6" y="10">not supported</text>
+  <text class="title" x="4" y="50.4">Qwen3-0.6B</text>
+  <path class="grid" d="M 30 139.467 H 228"/>
+  <text class="grid" x="26" y="139.467">50</text>
+  <path class="grid" d="M 30 99.7344 H 228"/>
+  <text class="grid" x="26" y="99.7344">100</text>
+  <path class="axis" d="M 30 179.2 H 228"/>
+  <text class="cluster" x="82.5" y="191.55">one core</text>
+  <path fill="#cfcfcf" d="M 39 179.2 V 155.135 Q 39 153.135 41 153.135 H 52 Q 54 153.135 54 155.135 V 179.2 Z"/>
+  <path fill="#ababab" d="M 57 179.2 V 154.181 Q 57 152.181 59 152.181 H 70 Q 72 152.181 72 154.181 V 179.2 Z"/>
+  <path fill="#878787" d="M 75 179.2 V 129.547 Q 75 127.547 77 127.547 H 88 Q 90 127.547 90 129.547 V 179.2 Z"/>
+  <path class="x" d="M 97.2 169.9 L 103.8 176.5 M 97.2 176.5 L 103.8 169.9"/>
+  <path fill="#b509ac" d="M 111 179.2 V 102.052 Q 111 100.052 113 100.052 H 124 Q 126 100.052 126 102.052 V 179.2 Z"/>
+  <text class="cluster" x="184.5" y="191.55">full chip</text>
+  <path fill="#ababab" d="M 150 179.2 V 135.11 Q 150 133.11 152 133.11 H 163 Q 165 133.11 165 135.11 V 179.2 Z"/>
+  <path fill="#878787" d="M 168 179.2 V 108.091 Q 168 106.091 170 106.091 H 181 Q 183 106.091 183 108.091 V 179.2 Z"/>
+  <path class="x" d="M 190.2 169.9 L 196.8 176.5 M 190.2 176.5 L 196.8 169.9"/>
+  <path fill="#b509ac" d="M 204 179.2 V 77.3384 Q 204 75.3384 206 75.3384 H 217 Q 219 75.3384 219 77.3384 V 179.2 Z"/>
+  <text class="value" x="211.5" y="62.9884">130.7</text>
+  <text class="title" x="248" y="50.4">Llama-3.2-1B</text>
+  <path class="grid" d="M 274 139.467 H 472"/>
+  <path class="grid" d="M 274 99.7344 H 472"/>
+  <path class="axis" d="M 274 179.2 H 472"/>
+  <text class="cluster" x="326.5" y="191.55">one core</text>
+  <path fill="#cfcfcf" d="M 283 179.2 V 166.419 Q 283 164.419 285 164.419 H 296 Q 298 164.419 298 166.419 V 179.2 Z"/>
+  <path fill="#ababab" d="M 301 179.2 V 157.36 Q 301 155.36 303 155.36 H 314 Q 316 155.36 316 157.36 V 179.2 Z"/>
+  <path fill="#878787" d="M 319 179.2 V 159.585 Q 319 157.585 321 157.585 H 332 Q 334 157.585 334 159.585 V 179.2 Z"/>
+  <path fill="#5c5c5c" d="M 337 179.2 V 77.1795 Q 337 75.1795 339 75.1795 H 350 Q 352 75.1795 352 77.1795 V 179.2 Z"/>
+  <path fill="#b509ac" d="M 355 179.2 V 119.614 Q 355 117.614 357 117.614 H 368 Q 370 117.614 370 119.614 V 179.2 Z"/>
+  <text class="cluster" x="428.5" y="191.55">full chip</text>
+  <path fill="#ababab" d="M 394 179.2 V 137.494 Q 394 135.494 396 135.494 H 407 Q 409 135.494 409 137.494 V 179.2 Z"/>
+  <path fill="#878787" d="M 412 179.2 V 133.52 Q 412 131.52 414 131.52 H 425 Q 427 131.52 427 133.52 V 179.2 Z"/>
+  <path fill="#5c5c5c" d="M 430 179.2 V 85.8408 Q 430 83.8408 432 83.8408 H 443 Q 445 83.8408 445 85.8408 V 179.2 Z"/>
+  <path fill="#b509ac" d="M 448 179.2 V 77.2589 Q 448 75.2589 450 75.2589 H 461 Q 463 75.2589 463 77.2589 V 179.2 Z"/>
+  <text class="value" x="455.5" y="62.9089">130.8</text>
+  <text class="title" x="492" y="50.4">Gemma-3-1B</text>
+  <path class="grid" d="M 518 139.467 H 716"/>
+  <path class="grid" d="M 518 99.7344 H 716"/>
+  <path class="axis" d="M 518 179.2 H 716"/>
+  <text class="cluster" x="570.5" y="191.55">one core</text>
+  <path fill="#cfcfcf" d="M 527 179.2 V 163.956 Q 527 161.956 529 161.956 H 540 Q 542 161.956 542 163.956 V 179.2 Z"/>
+  <path fill="#ababab" d="M 545 179.2 V 161.333 Q 545 159.333 547 159.333 H 558 Q 560 159.333 560 161.333 V 179.2 Z"/>
+  <path class="x" d="M 567.2 169.9 L 573.8 176.5 M 567.2 176.5 L 573.8 169.9"/>
+  <path class="x" d="M 585.2 169.9 L 591.8 176.5 M 585.2 176.5 L 591.8 169.9"/>
+  <path fill="#b509ac" d="M 599 179.2 V 147.745 Q 599 145.745 601 145.745 H 612 Q 614 145.745 614 147.745 V 179.2 Z"/>
+  <text class="cluster" x="672.5" y="191.55">full chip</text>
+  <path fill="#ababab" d="M 638 179.2 V 143.056 Q 638 141.056 640 141.056 H 651 Q 653 141.056 653 143.056 V 179.2 Z"/>
+  <path class="x" d="M 660.2 169.9 L 666.8 176.5 M 660.2 176.5 L 666.8 169.9"/>
+  <path class="x" d="M 678.2 169.9 L 684.8 176.5 M 678.2 176.5 L 684.8 169.9"/>
+  <path fill="#b509ac" d="M 692 179.2 V 103.642 Q 692 101.642 694 101.642 H 705 Q 707 101.642 707 103.642 V 179.2 Z"/>
+  <text class="value" x="699.5" y="89.2915">97.6</text>
+  <text class="title" x="4" y="226.4">SmolLM3-3B</text>
+  <path class="grid" d="M 30 320.5 H 228"/>
+  <text class="grid" x="26" y="320.5">20</text>
+  <path class="grid" d="M 30 285.8 H 228"/>
+  <text class="grid" x="26" y="285.8">40</text>
+  <path class="axis" d="M 30 355.2 H 228"/>
+  <text class="cluster" x="82.5" y="367.55">one core</text>
+  <path fill="#cfcfcf" d="M 39 355.2 V 343.32 Q 39 341.32 41 341.32 H 52 Q 54 341.32 54 343.32 V 355.2 Z"/>
+  <path fill="#ababab" d="M 57 355.2 V 339.85 Q 57 337.85 59 337.85 H 70 Q 72 337.85 72 339.85 V 355.2 Z"/>
+  <path fill="#878787" d="M 75 355.2 V 336.38 Q 75 334.38 77 334.38 H 88 Q 90 334.38 90 336.38 V 355.2 Z"/>
+  <path class="x" d="M 97.2 345.9 L 103.8 352.5 M 97.2 352.5 L 103.8 345.9"/>
+  <path fill="#b509ac" d="M 111 355.2 V 325.97 Q 111 323.97 113 323.97 H 124 Q 126 323.97 126 325.97 V 355.2 Z"/>
+  <text class="cluster" x="184.5" y="367.55">full chip</text>
+  <path fill="#ababab" d="M 150 355.2 V 322.5 Q 150 320.5 152 320.5 H 163 Q 165 320.5 165 322.5 V 355.2 Z"/>
+  <path fill="#878787" d="M 168 355.2 V 313.825 Q 168 311.825 170 311.825 H 181 Q 183 311.825 183 313.825 V 355.2 Z"/>
+  <path class="x" d="M 190.2 345.9 L 196.8 352.5 M 190.2 352.5 L 196.8 345.9"/>
+  <path fill="#b509ac" d="M 204 355.2 V 279.125 Q 204 277.125 206 277.125 H 217 Q 219 277.125 219 279.125 V 355.2 Z"/>
+  <text class="value" x="211.5" y="264.775">45</text>
+  <text class="title" x="248" y="226.4">Phi-4-mini</text>
+  <path class="grid" d="M 274 320.5 H 472"/>
+  <path class="grid" d="M 274 285.8 H 472"/>
+  <path class="axis" d="M 274 355.2 H 472"/>
+  <text class="cluster" x="326.5" y="367.55">one core</text>
+  <path fill="#cfcfcf" d="M 283 355.2 V 347.31 Q 283 345.31 285 345.31 H 296 Q 298 345.31 298 347.31 V 355.2 Z"/>
+  <path fill="#ababab" d="M 301 355.2 V 336.38 Q 301 334.38 303 334.38 H 314 Q 316 334.38 316 336.38 V 355.2 Z"/>
+  <path class="x" d="M 323.2 345.9 L 329.8 352.5 M 323.2 352.5 L 329.8 345.9"/>
+  <path class="x" d="M 341.2 345.9 L 347.8 352.5 M 341.2 352.5 L 347.8 345.9"/>
+  <path fill="#b509ac" d="M 355 355.2 V 308.62 Q 355 306.62 357 306.62 H 368 Q 370 306.62 370 308.62 V 355.2 Z"/>
+  <text class="cluster" x="428.5" y="367.55">full chip</text>
+  <path fill="#ababab" d="M 394 355.2 V 319.03 Q 394 317.03 396 317.03 H 407 Q 409 317.03 409 319.03 V 355.2 Z"/>
+  <path class="x" d="M 416.2 345.9 L 422.8 352.5 M 416.2 352.5 L 422.8 345.9"/>
+  <path class="x" d="M 434.2 345.9 L 440.8 352.5 M 434.2 352.5 L 440.8 345.9"/>
+  <path fill="#b509ac" d="M 448 355.2 V 267.674 Q 448 265.674 450 265.674 H 461 Q 463 265.674 463 267.674 V 355.2 Z"/>
+  <text class="value" x="455.5" y="253.324">51.6</text>
+  <text class="title" x="492" y="226.4">OLMoE-1B-7B</text>
+  <path class="grid" d="M 518 320.5 H 716"/>
+  <path class="grid" d="M 518 285.8 H 716"/>
+  <path class="axis" d="M 518 355.2 H 716"/>
+  <text class="cluster" x="570.5" y="367.55">one core</text>
+  <path fill="#cfcfcf" d="M 527 355.2 V 341.585 Q 527 339.585 529 339.585 H 540 Q 542 339.585 542 341.585 V 355.2 Z"/>
+  <path fill="#ababab" d="M 545 355.2 V 338.114 Q 545 336.114 547 336.114 H 558 Q 560 336.114 560 338.114 V 355.2 Z"/>
+  <path fill="#878787" d="M 563 355.2 V 334.645 Q 563 332.645 565 332.645 H 576 Q 578 332.645 578 334.645 V 355.2 Z"/>
+  <path class="x" d="M 585.2 345.9 L 591.8 352.5 M 585.2 352.5 L 591.8 345.9"/>
+  <path fill="#b509ac" d="M 599 355.2 V 322.5 Q 599 320.5 601 320.5 H 612 Q 614 320.5 614 322.5 V 355.2 Z"/>
+  <text class="cluster" x="672.5" y="367.55">full chip</text>
+  <path fill="#ababab" d="M 638 355.2 V 315.56 Q 638 313.56 640 313.56 H 651 Q 653 313.56 653 315.56 V 355.2 Z"/>
+  <path fill="#878787" d="M 656 355.2 V 305.15 Q 656 303.15 658 303.15 H 669 Q 671 303.15 671 305.15 V 355.2 Z"/>
+  <path class="x" d="M 678.2 345.9 L 684.8 352.5 M 678.2 352.5 L 684.8 345.9"/>
+  <path fill="#b509ac" d="M 692 355.2 V 261.775 Q 692 259.775 694 259.775 H 705 Q 707 259.775 707 261.775 V 355.2 Z"/>
+  <text class="value" x="699.5" y="247.425">55</text>
+</svg>
