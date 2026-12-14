@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 713" width="340" height="713" role="img" aria-labelledby="title">
+  <title id="title">The core idea of each architecture, one small diagram per row of the table</title>
+  <style>
+    @font-face { font-family: RobotoSVG; font-weight: 400; src: url(data:font/woff;base64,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) format('woff'); }
+    @font-face { font-family: RobotoSVG; font-weight: 500; src: url(data:font/woff;base64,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) format('woff'); }
+    @font-face { font-family: RobotoSVG; font-weight: 700; src: url(data:font/woff;base64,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) format('woff'); }
+    text { font-family: RobotoSVG, "Helvetica Neue", Helvetica, Arial, sans-serif; dominant-baseline: central; text-anchor: middle; }
+    .title { font-size: 13px; font-weight: 700; fill: #1c1c1d; }
+    .lab, .labl { font-size: 12px; fill: #6b6b6b; }
+    .labl { text-anchor: start; }
+    .labi { font-size: 12px; font-weight: 500; fill: #1c1c1d; }
+    .labw { font-size: 12px; font-weight: 500; fill: #fff; }
+    .lng, .lna, .lnw { fill: none; stroke-width: 1.5; stroke-linecap: round; }
+    .lng { stroke: #8a8a8a; }
+    .lna { stroke: #b509ac; }
+    .lnw { stroke: #fff; }
+  </style>
+  <defs>
+    <marker id="hg" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#8a8a8a"/></marker>
+    <marker id="ha" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#b509ac"/></marker>
+    <marker id="hw" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M 0 0 L 8 4 L 0 8 Z" fill="#fff"/></marker>
+  </defs>
+<text class="title" x="83" y="8.4">Linear-attention hybrid</text>
+<g transform="translate(3.8 31.68) scale(0.88)">
+<rect x="10" y="0" width="160" height="16" rx="3" fill="#b509ac"/>
+<text class="labw" x="90" y="8">linear</text>
+<rect x="10" y="26" width="160" height="16" rx="3" fill="#b509ac"/>
+<text class="labw" x="90" y="34">linear</text>
+<rect x="10" y="52" width="160" height="16" rx="3" fill="#b509ac"/>
+<text class="labw" x="90" y="60">linear</text>
+<rect x="10" y="78" width="160" height="16" rx="3" fill="#dcdcdc"/>
+<text class="labi" x="90" y="86">full</text>
+</g>
+<text class="title" x="257" y="8.4">State-space hybrid</text>
+<g transform="translate(177.8 33.44) scale(0.88)">
+<rect x="21" y="76" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<path class="lng" d="M 28 74 V 42" marker-end="url(#hg)"/>
+<rect x="21" y="24" width="14" height="14" rx="2" fill="#f0f0f0"/>
+<rect x="52" y="76" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<path class="lng" d="M 59 74 V 42" marker-end="url(#hg)"/>
+<path class="lna" d="M 37 31 H 49" marker-end="url(#ha)"/>
+<rect x="52" y="24" width="14" height="14" rx="2" fill="#f0f0f0"/>
+<rect x="83" y="76" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<path class="lng" d="M 90 74 V 42" marker-end="url(#hg)"/>
+<path class="lna" d="M 68 31 H 80" marker-end="url(#ha)"/>
+<rect x="83" y="24" width="14" height="14" rx="2" fill="#f0f0f0"/>
+<rect x="114" y="76" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<path class="lng" d="M 121 74 V 42" marker-end="url(#hg)"/>
+<path class="lna" d="M 99 31 H 111" marker-end="url(#ha)"/>
+<rect x="114" y="24" width="14" height="14" rx="2" fill="#f0f0f0"/>
+<rect x="145" y="76" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<path class="lng" d="M 152 74 V 42" marker-end="url(#hg)"/>
+<path class="lna" d="M 130 31 H 142" marker-end="url(#ha)"/>
+<rect x="145" y="24" width="14" height="14" rx="2" fill="#b509ac"/>
+<text class="lab" x="152" y="12">state</text>
+</g>
+<text class="title" x="83" y="156.4">Latent attention</text>
+<g transform="translate(3.8 182.32) scale(0.88)">
+<rect x="20" y="0" width="24" height="88" rx="3" fill="#dcdcdc"/>
+<rect x="136" y="0" width="24" height="88" rx="3" fill="#dcdcdc"/>
+<path fill="#f0f0f0" d="M 44 0 L 64 32 V 56 L 44 88 Z M 136 0 L 116 32 V 56 L 136 88 Z"/>
+<rect x="64" y="32" width="52" height="24" rx="3" fill="#b509ac"/>
+<text class="labw" x="90" y="44">latent</text>
+</g>
+<text class="title" x="257" y="156.4">Sparse attention</text>
+<g transform="translate(177.8 194.501) scale(0.88)">
+<path class="lna" d="M 168 43.315 Q 99.75 -41.315 31.5 43.315"/>
+<path class="lna" d="M 168 43.315 Q 129 -5.045 90 43.315"/>
+<path class="lna" d="M 168 43.315 Q 148.5 19.135 129 43.315"/>
+<rect x="5" y="46.315" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<rect x="24.5" y="46.315" width="14" height="14" rx="2" fill="#b509ac"/>
+<rect x="44" y="46.315" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<rect x="63.5" y="46.315" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<rect x="83" y="46.315" width="14" height="14" rx="2" fill="#b509ac"/>
+<rect x="102.5" y="46.315" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<rect x="122" y="46.315" width="14" height="14" rx="2" fill="#b509ac"/>
+<rect x="141.5" y="46.315" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<rect x="161" y="46.315" width="14" height="14" rx="2" fill="#5c5c5c"/>
+</g>
+<text class="title" x="83" y="304.4">Looped transformer</text>
+<g transform="translate(3.8 326.8) scale(0.88)">
+<rect x="83" y="0" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<rect x="83" y="82" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<path class="lng" d="M 90 80 V 66" marker-end="url(#hg)"/>
+<path class="lng" d="M 90 30 V 18" marker-end="url(#hg)"/>
+<rect x="50" y="33" width="80" height="30" rx="3" fill="#dcdcdc"/>
+<text class="labi" x="90" y="48">layers</text>
+<path class="lna" d="M 131 37 H 146 A 11 11 0 0 1 146 59 H 135" marker-end="url(#ha)"/>
+</g>
+<text class="title" x="257" y="304.4">Mixture of experts</text>
+<g transform="translate(177.8 326.8) scale(0.88)">
+<rect x="0" y="41" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<path class="lng" d="M 16 48 H 26" marker-end="url(#hg)"/>
+<rect x="30" y="37" width="50" height="22" rx="3" fill="#dcdcdc"/>
+<text class="labi" x="55" y="48">router</text>
+<path class="lna" d="M 82 48 C 96 48 96 23.4 110 23.4" marker-end="url(#ha)"/>
+<path class="lna" d="M 82 48 C 96 48 96 72.6 110 72.6" marker-end="url(#ha)"/>
+<rect x="114" y="0" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<rect x="114" y="16.4" width="14" height="14" rx="2" fill="#b509ac"/>
+<rect x="114" y="32.8" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<rect x="114" y="49.2" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<rect x="114" y="65.6" width="14" height="14" rx="2" fill="#b509ac"/>
+<rect x="114" y="82" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<text class="labl" x="134" y="48">experts</text>
+</g>
+<text class="title" x="83" y="452.4">Multi-token prediction</text>
+<g transform="translate(3.8 474.8) scale(0.88)">
+<rect x="51" y="82" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<path class="lng" d="M 58 80 V 63" marker-end="url(#hg)"/>
+<rect x="72" y="82" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<path class="lng" d="M 79 80 V 63" marker-end="url(#hg)"/>
+<rect x="93" y="82" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<path class="lng" d="M 100 80 V 63" marker-end="url(#hg)"/>
+<rect x="114" y="82" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<path class="lng" d="M 121 80 V 63" marker-end="url(#hg)"/>
+<rect x="30" y="41" width="120" height="18" rx="3" fill="#dcdcdc"/>
+<text class="labi" x="90" y="50">model</text>
+<path class="lng" d="M 79 39 V 18" marker-end="url(#hg)"/>
+<rect x="72" y="0" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<path class="lna" d="M 100 39 V 18" marker-end="url(#ha)"/>
+<rect x="93" y="0" width="14" height="14" rx="2" fill="#b509ac"/>
+<path class="lna" d="M 121 39 V 18" marker-end="url(#ha)"/>
+<rect x="114" y="0" width="14" height="14" rx="2" fill="#b509ac"/>
+</g>
+<text class="title" x="257" y="452.4">Multimodal</text>
+<g transform="translate(177.8 482.28) scale(0.88)">
+<rect x="10" y="0" width="160" height="18" rx="3" fill="#dcdcdc"/>
+<text class="labi" x="90" y="9">model</text>
+<path class="lna" d="M 27 40 V 22" marker-end="url(#ha)"/>
+<rect x="20" y="42" width="14" height="14" rx="2" fill="#b509ac"/>
+<path class="lna" d="M 45 40 V 22" marker-end="url(#ha)"/>
+<rect x="38" y="42" width="14" height="14" rx="2" fill="#b509ac"/>
+<path class="lna" d="M 63 40 V 22" marker-end="url(#ha)"/>
+<rect x="56" y="42" width="14" height="14" rx="2" fill="#b509ac"/>
+<path class="lna" d="M 81 40 V 22" marker-end="url(#ha)"/>
+<rect x="74" y="42" width="14" height="14" rx="2" fill="#b509ac"/>
+<path class="lng" d="M 117 40 V 22" marker-end="url(#hg)"/>
+<rect x="110" y="42" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<path class="lng" d="M 135 40 V 22" marker-end="url(#hg)"/>
+<rect x="128" y="42" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<path class="lng" d="M 153 40 V 22" marker-end="url(#hg)"/>
+<rect x="146" y="42" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<text class="lab" x="54" y="72">image</text>
+<text class="lab" x="135" y="72">text</text>
+</g>
+<text class="title" x="170" y="600.4">Diffusion</text>
+<g transform="translate(90.8 622.8) scale(0.88)">
+<rect x="26" y="0" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<rect x="45" y="0" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<rect x="64" y="0" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<rect x="83" y="0" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<rect x="102" y="0" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<rect x="121" y="0" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<rect x="140" y="0" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<path class="lng" d="M 90 20 V 35" marker-end="url(#hg)"/>
+<rect x="26" y="41" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<rect x="45" y="41" width="14" height="14" rx="2" fill="#b509ac"/>
+<rect x="64" y="41" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<rect x="83" y="41" width="14" height="14" rx="2" fill="#b509ac"/>
+<rect x="102" y="41" width="14" height="14" rx="2" fill="#b509ac"/>
+<rect x="121" y="41" width="14" height="14" rx="2" fill="#dcdcdc"/>
+<rect x="140" y="41" width="14" height="14" rx="2" fill="#b509ac"/>
+<path class="lng" d="M 90 61 V 76" marker-end="url(#hg)"/>
+<rect x="26" y="82" width="14" height="14" rx="2" fill="#b509ac"/>
+<rect x="45" y="82" width="14" height="14" rx="2" fill="#b509ac"/>
+<rect x="64" y="82" width="14" height="14" rx="2" fill="#b509ac"/>
+<rect x="83" y="82" width="14" height="14" rx="2" fill="#b509ac"/>
+<rect x="102" y="82" width="14" height="14" rx="2" fill="#b509ac"/>
+<rect x="121" y="82" width="14" height="14" rx="2" fill="#b509ac"/>
+<rect x="140" y="82" width="14" height="14" rx="2" fill="#b509ac"/>
+</g>
+</svg>

@@ -1,10 +1,6 @@
 ---
 layout: default
 ---
-{% assign year = page.date | date: '%Y' %}
-{% assign tags = page.tags | join: '' %}
-{% assign categories = page.categories | join: '' %}
-{% assign url_beginning = page.url | slice: 0, 6 %}
 
 {% if page._styles %}
   <!-- Page/Post style -->
@@ -13,52 +9,38 @@ layout: default
   </style>
 {% endif %}
 
-<div class="post">
+<div class="post blog-post">
   <header class="post-header">
+    {% assign released = page.date | date: '%Y-%m-%d' %}
+    {% assign modified = page.last_modified_at | date: '%Y-%m-%d' %}
+    <p class="post-kicker">
+      {% if page.kicker %}{{ page.kicker }} &middot; {% endif %}{{ page.date | date: '%B %-d, %Y' }}
+      {% if page.last_modified_at and modified != released %}
+        <span class="post-updated">&middot; Updated {{ page.last_modified_at | date: '%B %-d, %Y' }}</span>
+      {% endif %}
+    </p>
     <h1 class="post-title">{{ page.title }}</h1>
-    <p class="post-meta">
-      Created on {{ page.date | date: '%B %d, %Y' }}
-      {% if page.author %}by {{ page.author }}{% endif %}
-      {% if page.last_updated %}, last updated on {{ page.last_updated | date: '%B %d, %Y' }}{% endif %}
-      {% if page.meta %}• {{ page.meta }}{% endif %}
-    </p>
-    <p class="post-tags">
-      {% if url_beginning == '/blog/' %}
-        <a href="{{ year | prepend: '/blog/' | relative_url }}"> <i class="fa-solid fa-calendar fa-sm"></i> {{ year }} </a>
-      {% else %}
-        <i class="fa-solid fa-calendar fa-sm"></i> {{ year }}
-      {% endif %}
-      {% if tags != '' %}
-        &nbsp; &middot; &nbsp;
-        {% for tag in page.tags %}
-          {% if url_beginning == '/blog/' %}
-            <a href="{{ tag | slugify | prepend: '/blog/tag/' | relative_url }}"> <i class="fa-solid fa-hashtag fa-sm"></i> {{ tag }}</a>
-          {% else %}
-            <i class="fa-solid fa-hashtag fa-sm"></i> {{ tag }}
-          {% endif %}
-          {% unless forloop.last %}
-            &nbsp;
-          {% endunless %}
-        {% endfor %}
-      {% endif %}
-
-      {% if categories != '' %}
-        &nbsp; &middot; &nbsp;
-        {% for category in page.categories %}
-          {% if url_beginning == '/blog/' %}
-            <a href="{{ category | slugify | prepend: '/blog/category/' | relative_url }}"> <i class="fa-solid fa-tag fa-sm"></i> {{ category -}}</a>
-          {% else %}
-            <i class="fa-solid fa-tag fa-sm"></i> {{ category }}
-          {% endif %}
-          {% unless forloop.last %}
-            &nbsp;
-          {% endunless %}
-        {% endfor %}
-      {% endif %}
-    </p>
+    {% if page.description %}
+      <p class="post-lede">{{ page.description }}</p>
+    {% endif %}
+    {% if page.authors %}
+      <p class="post-byline">
+        By
+        {% for author in page.authors -%}
+          {%- if forloop.last and forloop.length > 1 %} and {% elsif forloop.index > 1 %}, {% endif -%}
+          <a href="{{ author.url }}">{{ author.name }}</a>
+        {%- endfor %}
+      </p>
+    {% endif %}
   </header>
 
   <article class="post-content">
+    <aside class="post-toc">
+      <nav aria-label="On this page">
+        <p>On this page</p>
+        <ul></ul>
+      </nav>
+    </aside>
     {% if page.toc and page.toc.beginning %}
       <div id="table-of-contents">
         {% toc %}
@@ -66,9 +48,41 @@ layout: default
       <hr>
     {% endif %}
     <div id="markdown-content">
-      {{ content }}
+      {{ content | replace: '<table', '<div class="table-wrap"><table' | replace: '</table>', '</table></div>' }}
     </div>
   </article>
+
+  <script>
+    // Contents rail: lists the h2s, marks the one in view
+    (function () {
+      var rail = document.querySelector('.post-toc');
+      var body = document.getElementById('markdown-content');
+      var heads = body.querySelectorAll('h2[id]');
+      if (!heads.length) {
+        rail.remove();
+        return;
+      }
+      var list = rail.querySelector('ul');
+      heads.forEach(function (h) {
+        var a = document.createElement('a');
+        a.href = '#' + h.id;
+        a.textContent = h.textContent;
+        list.appendChild(document.createElement('li')).appendChild(a);
+      });
+      var links = list.querySelectorAll('a');
+      function spy() {
+        var i = 0;
+        heads.forEach(function (h, k) {
+          if (h.getBoundingClientRect().top < 140) i = k;
+        });
+        links.forEach(function (a, k) {
+          a.classList.toggle('active', k === i);
+        });
+      }
+      spy();
+      window.addEventListener('scroll', spy, { passive: true });
+    })();
+  </script>
 
   {% if page.citation %}
     {% include citation.liquid %}
